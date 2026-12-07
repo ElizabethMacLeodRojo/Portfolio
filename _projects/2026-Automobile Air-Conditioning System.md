@@ -5,7 +5,8 @@ description: Thermodynamics Portfolio Project
 
 featured: false   # change to true to always show this project on your home page
 image: /assets/images/System Diagram Thermo.jpg
-imagealt: Line-art CAD drawing of a vintage tabletop radio, with four vacuum tubes and a tuning coil mounted above the dial and speaker grilles
+imagealt: Diagram of the system being analyzed. It consists of a conventional vapor-compression refrigeration cycle consisting of a compressor,
+condenser, expansion valve, and evaporator
 ---
 
 > 📄 **Example page.** Replace all of it with your own project. The Latin text below is
