@@ -27,25 +27,22 @@ and component design while maintaining a cooling capacity of
 
 ### Thermodynamic States
 
-image: "/assets/images/thermo-part-b.png"
+![Part B]({{ "/assets/images/thermo-part-b.png" | relative_url }})
 
 ### System Performance
 
-image: "/assets/images/thermo-part-c.png"
+![Part C]({{ "/assets/images/thermo-part-c.png" | relative_url }})
 
 ### Conversion Evaluation
 
-image: "/assets/images/thermo-part-d.png"
+![Part D]({{ "/assets/images/thermo-part-d.png" | relative_url }})
 
-### R-1234yf State Table
+### State Table
 
-image: "/assets/images/thermo-state-table.png"
+![State Table]({{ "/assets/images/thermo-state-table.png" | relative_url }})
 
-### R-134a and R-1234yf Performance Comparison
-
-image: "/assets/images/thermo-comparison-table.png"
-
-###Brief Engineering Discussion:
+### Brief Engineering Discussion:
+The cooling capacity and operating temperatures remain constant; however, the new refrigerant, R-1234yf, has a lower refrigeration effect when compared to R-134a. This resulted in a required 33.65% increase in mass flow rate. This meant the compressor inlet volumetric flow rate also increased by 14.5%. Then, compressor displacement also increased by 14.5%, assuming constant compressor speed and volumetric efficiency. The expansion valve probably needs to be resized as well to accommodate these changes. Even though cooling capacity and operating temperature remain the same, differences in refrigeration properties also result in needing to consider changing the components of the system.
 
 
 
