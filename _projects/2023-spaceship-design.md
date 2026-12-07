@@ -1,7 +1,7 @@
 ---
 layout: project
-title: Spaceship Design
-description: Just a spaceship that I designed
+title: Bridge Design
+description: Statics Portfolio Project
 technologies:
   - SolidWorks
   - Machining
