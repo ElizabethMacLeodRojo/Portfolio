@@ -7,12 +7,9 @@
 
 
 # Site Settings
-title                    : Mechanical Engineering Portfolio 
-name                     : Elizabeth MacLeod
-# One line about you. It appears under your name on the home page, and it is
-# what search engines and messaging apps show when someone shares your link.
-Mechanical Engineering student at Cornell interested in mechanical design, prototyping, testing, and product development.               : "Mechanical engineering student at Cornell. [What you like working on.]"
-
+title: Mechanical Engineering Portfolio
+name: Elizabeth MacLeod
+description: "Mechanical Engineering student at Cornell University interested in mechanical design, prototyping, testing, and product development."
 # Theme and Style
 theme: jekyll-theme-minimal
 color_scheme: light # light/default, dark, aqua, or desert
