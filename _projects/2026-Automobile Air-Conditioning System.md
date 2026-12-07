@@ -8,7 +8,7 @@ image: "/assets/images/System Diagram Thermo.jpg"
 imagealt: "Diagram of a conventional vapor-compression refrigeration cycle consisting of a compressor, condenser, expansion valve, and evaporator."
 ---
 
-## Project Overview
+# Project Overview
 
 As part of MAE 2210: Thermodynamics at Cornell University, 
 I analyzed the conversion of an automobile air-conditioning 
