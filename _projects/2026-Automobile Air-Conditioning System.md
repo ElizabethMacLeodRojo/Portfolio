@@ -22,21 +22,27 @@ and component design while maintaining a cooling capacity of
 6.50 kW.
 
 ### Operating Pressures
+
 ![Part A]({{ "/assets/images/thermo-part-a.png" | relative_url }})
 
-###Thermodynamic States
+### Thermodynamic States
+
 image: "/assets/images/thermo-part-b.png"
 
 ### System Performance
+
 image: "/assets/images/thermo-part-c.png"
 
 ### Conversion Evaluation
+
 image: "/assets/images/thermo-part-d.png"
 
-###R-1234yf State Table
+### R-1234yf State Table
+
 image: "/assets/images/thermo-state-table.png"
 
-###R-134a and R-1234yf Performance Comparison
+### R-134a and R-1234yf Performance Comparison
+
 image: "/assets/images/thermo-comparison-table.png"
 
 ###Brief Engineering Discussion:
