@@ -45,7 +45,7 @@ and component design while maintaining a cooling capacity of
 
 ![Comparison Table]({{ "/assets/images/thermo-comparison-table.png" | relative_url }})
 
-### Brief Engineering Discussion:
+### Brief Engineering Discussion (D8):
 The cooling capacity and operating temperatures remain constant; however, the new refrigerant, R-1234yf, has a lower refrigeration effect when compared to R-134a. This resulted in a required 33.65% increase in mass flow rate. This meant the compressor inlet volumetric flow rate also increased by 14.5%. Then, compressor displacement also increased by 14.5%, assuming constant compressor speed and volumetric efficiency. The expansion valve probably needs to be resized as well to accommodate these changes. Even though cooling capacity and operating temperature remain the same, differences in refrigeration properties also result in needing to consider changing the components of the system.
 
 
