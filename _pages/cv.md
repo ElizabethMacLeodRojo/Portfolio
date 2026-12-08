@@ -17,16 +17,17 @@ One or two sentences: what you are studying, and what you are looking for next.
 
 ## Education
 - **Cornell University**  
-  *Bachelor of Science in Mechanical and Aerospace Engineering*  
-  Graduation: Month, Year
+  *Bachelor of Science in Mechanical Engineering*
+  *Minor in Business* 
+  Expected Graduation: May 2029
 
 ---
 
 ## Skills
-- **Software:** Autodesk Fusion 360, SolidWorks, ANSYS  
-- **Programming:** Python, MATLAB  
-- **Tools:** 3D Printing, Laser Cutting  
-
+- **CAD & Simulation:** Autodesk Fusion 360, SolidWorks, ANSYS (foundational)
+- **Programming:** Python, NumPy, MATLAB  
+- **Manufacturing:** 3D Printing, rapid prototyping, mechanical assembly
+- **Engineering:** Mechanical design, DFM/DFA, structural analysis, load testing, thermodynamic analysis, iterative design
 ---
 
 ## Projects
@@ -51,9 +52,17 @@ One or two sentences: what you are studying, and what you are looking for next.
 ---
 
 ## Extracurricular Activities
-- Member of a club or project team  
+*Ballet and Books* — Finance Chair
+
+Women in Engineering Club — Founder
+Upcycling Club - Founder
+
+*Tri Delta* — Member  
 
 ---
+## Contact
+Email: emm387@cornell.edu
+Location: Ithaca, New York
 
 ## References
 Available upon request.
