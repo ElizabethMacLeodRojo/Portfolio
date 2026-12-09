@@ -4,7 +4,7 @@ title: Bridge Design
 description: Statics Portfolio Project
 
 featured: false   # change to true to always show this project on your home page
-image: /assets/images/Bridge.pdf
+image: /assets/images/Bridge.png
 imagealt: Image of FBD of Warren Truss proposed Bridge Design
 ---
 For this project, I was assigned to develop a suitable truss design for a lightweight pedestrian bridge across a narrow gorge. The bridge must support pedestrians safely while minimizing the amount of material used in its construction. 
@@ -17,7 +17,7 @@ I was responsible for:
 The overall objective is to develop and justify an efficient engineering solution.
 
 The Following Specs were assigned:
-Add image of Bridge Specs here.
+![Bridge design specifications]({{ '/assets/images/BridgeSpecs.png' | relative_url }})
 
 Additional Requirements:
 - Rigid
@@ -53,7 +53,7 @@ I needed for my material and geomrety to
 
 ![Initial cross-section analysis and spreadsheet]({{ '/assets/images/Sheets%20Bridge.png' | relative_url }})
 
-Once I verified that BLAH BLAH BLAH... I moved onto including the weight of the pins and blah blah blah
+Once I verified that BLAH BLAH BLAH... I moved onto including the self-weight of the members and blah blah blah
 
 ![Self-weight calculations and updated force analysis]({{ '/assets/images/WeightedFBD.png' | relative_url }})
 
