@@ -56,7 +56,7 @@ This method allows me to calculate how the deformation of each member contribute
 Before I was able to actually calculate the vertical deflection, normal stress, and the buckling resistance of the members, I needed to choose a material and cross-sectional geometry.
 
 I used the following equations to determine the minimum cross-sectional area. 
-![Method of joints calculations]({{ '/assets/images/Bridge%20Equations.png' | relative_url }})
+![Bridge Equations]({{ '/assets/images/Bridge%20Equations.png' | relative_url }})
 ![Material properties and design equations]({{ '/assets/images/Steel.png' | relative_url }})
 
 I used the numerical force value from the members experiencing the most load (Members BD, CE, and DF) to calculate the minimum moment of inertia required.
@@ -77,7 +77,7 @@ The stress F.O.S. was never the limiting factor, so I focused on the buckling an
 
 Once I verified that my cross-section satisfied the stress, buckling, and deflection requirements, I moved on to including the self-weight of the members.
 
-I used the density of steel, cross-sectionalarea, and length of each member to calculate the individual masses, and then to forces by multiplying by gravitational acceleration and distributing half the members weight to the connecting joints.
+I used the density of steel, cross-sectionalarea, and length of each member to calculate the individual masses, and then to forces by multiplying by gravitational acceleration and distributing half the member's weight to the connecting joints.
 
 Then, I updated my FBD and repeated the Method of Joints to account for self-weight and pedestrian loading.
 ![Self-weight calculations and updated force analysis]({{ '/assets/images/WeightedFBD.png' | relative_url }})
@@ -86,4 +86,5 @@ Then, I updated my FBD and repeated the Method of Joints to account for self-wei
 
 ![Final spreadsheet including self-weight]({{ '/assets/images/SelfWeightSheets%20Bridge.png' | relative_url }})
 
+![Final bridge results]({{ '/assets/images/Bridge%20Results.png' | relative_url }})
 
