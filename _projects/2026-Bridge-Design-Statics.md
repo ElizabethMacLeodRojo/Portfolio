@@ -51,3 +51,12 @@ Add steel image
 
 I needed for my material and geomrety to 
 
+ADD Sheets Bridge image here
+
+Once I verified that BLAH BLAH BLAH... I moved onto including the weight of the pins and blah blah blah
+
+ADD weightedFBD image here
+
+ADD SelfWeightSheets Bridge image here
+
+
