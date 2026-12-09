@@ -90,4 +90,4 @@ The final I-beam cross-section had a flange width of 66 mm, a web thickness of 3
 
 After accounting for self-weight, the design satisfied the required factors of safety against yielding and Euler buckling, and the vertical deflection at joint D remained below the allowable 25 mm.
 
-![Final bridge results]({{ '/assets/images/BridgeResults.png' | relative_url }})
+![Final bridge results]({{ '/assets/images/BridgeResults%20.png' | relative_url }})
