@@ -46,7 +46,7 @@ This method allowed me to calculate how the members collectively deformed and co
 However, before I was able to actually calculate each deflection and add them together, the stress, or the buckling experienced, I needed to pick a material and geometry.
 
 I used these equations to decide.
-ADD bridge equation image.
+![Method of joints calculations]({{ '/assets/images/Bridge%20Equations.png' | relative_url }})
 ![Material properties and design equations]({{ '/assets/images/Steel.png' | relative_url }})
 
 I needed for my material and geomrety to 
