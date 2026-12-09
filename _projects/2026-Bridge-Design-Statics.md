@@ -26,9 +26,9 @@ Additional Requirements:
 
 For this project, I neglected any change that would be caused by temperature.
 
-Add image of 1st FBD
-
 The first step I took was creating an overall FBD representing the distributed load across one side of the bridge, thus needing to divide the 30KN applied pedestrian load by 2. From there, I used the Tributary Length Method to apply vertical loads at the 4 pins experiencing the load and solved for my reaction forces Ay and Gy.
+
+Add image of 1st FBD
 
 In order to get an understanding of the load each member of the Truss was experiencing, I used the Method of Joints. Since the truss loading and geometry are symmetric about the center axis, the corresponding members on either side of the line of symmetry would experience identical axial forces. 
 
@@ -46,7 +46,7 @@ This method allowed me to calculate how the members collectively deformed and co
 However, before I was able to actually calculate each deflection and add them together, the stress, or the buckling experienced, I needed to pick a material and geometry.
 
 I used these equations to decide.
-ADD buckling eq image ADD stress eq image ADD deflection eq image.
+ADD bridge equation image.
 Add steel image
 
 I needed for my material and geomrety to 
