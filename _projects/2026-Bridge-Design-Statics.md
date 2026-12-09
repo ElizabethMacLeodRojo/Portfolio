@@ -28,17 +28,17 @@ For this project, I neglected any change that would be caused by temperature.
 
 The first step I took was creating an overall FBD representing the distributed load across one side of the bridge, thus needing to divide the 30KN applied pedestrian load by 2. From there, I used the Tributary Length Method to apply vertical loads at the 4 pins experiencing the load and solved for my reaction forces Ay and Gy.
 
-Add image of 1st FBD
+![Initial free-body diagram]({{ '/assets/images/1st%20FBD.png' | relative_url }})
 
 In order to get an understanding of the load each member of the Truss was experiencing, I used the Method of Joints. Since the truss loading and geometry are symmetric about the center axis, the corresponding members on either side of the line of symmetry would experience identical axial forces. 
 
-ADD MOJ image
+![Method of joints calculations]({{ '/assets/images/MOJ.png' | relative_url }})
 
 However, this only gave me the internal axial forces acting inside the members, along with whether each member was in tension or compression. 
 
 Therefore, I used the Unit-Load Method to analyze the deflection of the truss due to the load it was experiencing. 
 
-ADD image of truss deflection here
+![Unit-load method calculations]({{ '/assets/images/DeflectionTruss.png' | relative_url }})
 
 I removed all real loads and applied a unit force (1N) at pin D since it lay on the axis of symmetry in the direction of deflection.
 This method allowed me to calculate how the members collectively deformed and compare it to the allowable deflection overall of the bridge which is 25mm.
@@ -47,15 +47,15 @@ However, before I was able to actually calculate each deflection and add them to
 
 I used these equations to decide.
 ADD bridge equation image.
-Add steel image
+![Material properties and design equations]({{ '/assets/images/Steel.png' | relative_url }})
 
 I needed for my material and geomrety to 
 
-ADD Sheets Bridge image here
+![Initial cross-section analysis and spreadsheet]({{ '/assets/images/Sheets%20Bridge.png' | relative_url }})
 
 Once I verified that BLAH BLAH BLAH... I moved onto including the weight of the pins and blah blah blah
 
-ADD weightedFBD image here
+![Self-weight calculations and updated force analysis]({{ '/assets/images/WeightedFBD.png' | relative_url }})
 
 ADD SelfWeightSheets Bridge image here
 
