@@ -57,6 +57,6 @@ Once I verified that BLAH BLAH BLAH... I moved onto including the weight of the 
 
 ![Self-weight calculations and updated force analysis]({{ '/assets/images/WeightedFBD.png' | relative_url }})
 
-ADD SelfWeightSheets Bridge image here
+![Final spreadsheet including self-weight]({{ '/assets/images/SelfWeightSheets%20Bridge.png' | relative_url }})
 
 
