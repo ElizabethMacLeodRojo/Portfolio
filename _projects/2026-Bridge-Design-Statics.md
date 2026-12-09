@@ -13,10 +13,36 @@ I was responsible for:
 2. Selecting appropriate material, cross-sectional geometry, and dimensions of each member.
 3. Verifying that the structure meets the required factor of safety.
 4. Minimizing the total weight of the structure while satisfying all design requirements.
+
 The overall objective is to develop and justify an efficient engineering solution.
 
 The Following Specs were assigned:
 Add image of Bridge Specs here.
 
+Additional Requirements:
+- Rigid
+- Constructed from straight members connected by idealized pin joints
+- Symmetrical about the centerline of the bridge
 
+For this project, I neglected any change that would be caused by temperature.
+Add image of 1st overall FBD
+The first step I took was creating an overall FBD representing the distributed load across one side of the bridge, thus needing to divide the 30KN applied pedestrian load by 2. From there, I used the Tributary Length Method to apply vertical loads at the 4 pins experiencing the load and solved for my reaction forces Ay and Gy.
+
+In order to get an understanding of the load each member of the Truss was experiencing, I used the Method of Joints. Since the truss loading and geometry are symmetric about the center axis, the corresponding members on either side of the line of symmetry would experience identical axial forces. 
+
+However, this only gave me the internal axial forces acting inside the members, along with whether each member was in tension or compression. 
+
+Therefore, I used the Unit-Load Method to analyze the deflection of the truss due to the load it was experiencing. 
+
+ADD image of truss deflection here
+
+I removed all real loads and applied a unit force (1N) at pin D since it lay on the axis of symmetry in the direction of deflection.
+This method allowed me to calculate how the members collectively deformed and compare it to the allowable deflection overall of the bridge which is 25mm.
+
+However, before I was able to actually calculate each deflection and add them together, the stress, or the buckling experienced, I needed to pick a material and geometry.
+
+I used these equations to decide.
+ADD buckling image ADD stress image ADD deflection image.
+
+I needed for my material and geomrety to 
 
