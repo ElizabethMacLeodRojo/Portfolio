@@ -18,7 +18,7 @@ I was responsible for:
 
 The overall objective is to develop and justify an efficient engineering solution.
 
-##Design Requirements
+#Design Requirements#
 
 The Following Specs were assigned:
 ![Bridge design specifications]({{ '/assets/images/BridgeSpecs.png' | relative_url }})
