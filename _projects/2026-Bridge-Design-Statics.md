@@ -2,8 +2,9 @@
 layout: project
 title: Truss Bridge Design
 description: Advanced Statics Bridge Design Portfolio Project
+technologies: Method of Joints, Material Analysis
 
-featured: false   # change to true to always show this project on your home page
+featured: true   # change to true to always show this project on your home page
 image: /assets/images/Bridge.png
 imagealt: Image of FBD of Warren Truss proposed Bridge Design
 ---
