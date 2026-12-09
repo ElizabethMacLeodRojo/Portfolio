@@ -59,13 +59,13 @@ I used the following equations to determine the minimum cross-sectional area.
 ![Bridge Equations]({{ '/assets/images/Bridge%20Equations.png' | relative_url }})
 ![Material properties and design equations]({{ '/assets/images/Steel.png' | relative_url }})
 
-I used the numerical force value from the members experiencing the most load (Members BD, CE, and DF) to calculate the minimum moment of inertia required.
+I used the numerical force value from the members experiencing the most load (Members BD and DF) to calculate the minimum moment of inertia required.
 I selected structural steel as my material due to its high yield strength and Young's modulus; this added both strength and stiffness to the structure and allowed me to focus on minimizing the cross-sectional area.
 
 
 I initially attempted to use standard I-beam cross sections; however, the minimum area required was much smaller than that of the W100x19.3 rolled steel member (SI units), the smallest one in our approved textbook. Therefore, I decided to try out different numbers to reduce the overall weight of the structure.
 
-I calculated both the strong-axis and weak-axis moments of inertia of the I-beam. I made sure to use the weak-axis moment of inertia with my calculations so that my buckling calculation considered the worst-case scenario.
+I calculated both the strong-axis and weak-axis moments of inertia of the I-beam. I made sure to use the weak-axis moment of inertia with my calculations so that my buckling calculation considered the worst-case scenario. The truss members had a pinned-pinned condition, so the L equivalent matched the actual length.
 
 My Google spreadsheet allowed me to adjust the dimensions of the I-beam and observe how they affected the stress, deflection, buckling resistance, and total mass. 
 
@@ -77,13 +77,17 @@ The stress F.O.S. was never the limiting factor, so I focused on the buckling an
 
 Once I verified that my cross-section satisfied the stress, buckling, and deflection requirements, I moved on to including the self-weight of the members.
 
-I used the density of steel, cross-sectionalarea, and length of each member to calculate the individual masses, and then to forces by multiplying by gravitational acceleration and distributing half the member's weight to the connecting joints.
+I used the density of steel, cross-sectional area, and length of each member to calculate the individual masses. I then converted the masses into forces by multiplying them by gravitational acceleration and distributed half of each member's weight to each of its connecting joints.
 
 Then, I updated my FBD and repeated the Method of Joints to account for self-weight and pedestrian loading.
 ![Self-weight calculations and updated force analysis]({{ '/assets/images/WeightedFBD.png' | relative_url }})
 ![Final spreadsheet including self-weight]({{ '/assets/images/SelfWeightSheets%20Bridge.png' | relative_url }})
 
 ## Final Design
-The design requirements were met.
-The final design consisted of two identical structural steel Warren trusses, 12 m long, 2 m tall, and separated by a bridge of 2 m. 
+The final design consisted of two identical structural steel Warren trusses, each 12 m long and 2 m tall, separated by a bridge width of 2 m.
+
+The final I-beam cross-section had a flange width of 66 mm, a web thickness of 3 mm, a flange thickness of 4 mm, and an overall height of 42 mm, resulting in a cross-sectional area of 630 mm².
+
+After accounting for self-weight, the design satisfied the required factors of safety against yielding and Euler buckling, and the vertical deflection at joint D remained below the allowable 25 mm.
+
 ![Final bridge results]({{ '/assets/images/BridgeResults.png' | relative_url }})
