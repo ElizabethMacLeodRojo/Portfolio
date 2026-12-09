@@ -3,7 +3,7 @@ layout: project
 title: Automobile Air-Conditioning System
 description: Thermodynamics Portfolio Project
 technologies: Thermodynamics, Refrigeration Cycle Analysis
-featured: true
+featured: false
 image: "/assets/images/Diagram-Thermo.jpg"
 imagealt: "Diagram of a conventional vapor-compression refrigeration cycle consisting of a compressor, condenser, expansion valve, and evaporator."
 ---
