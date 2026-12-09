@@ -86,4 +86,4 @@ Then, I updated my FBD and repeated the Method of Joints to account for self-wei
 ## Final Design
 The design requirements were met.
 The final design consisted of two identical structural steel Warren trusses, 12 m long, 2 m tall, and separated by a bridge of 2 m. 
-![Final bridge results]({{ '/assets/images/Bridge%20Results.png' | relative_url }})
+![Final bridge results]({{ '/assets/images/BridgeResults.png' | relative_url }})
