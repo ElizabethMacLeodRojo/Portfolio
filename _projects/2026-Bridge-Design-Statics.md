@@ -18,7 +18,7 @@ I was responsible for:
 
 The overall objective is to develop and justify an efficient engineering solution.
 
-#Design Requirements#
+## Design Requirements
 
 The Following Specs were assigned:
 ![Bridge design specifications]({{ '/assets/images/BridgeSpecs.png' | relative_url }})
@@ -30,7 +30,7 @@ Additional Requirements:
 
 For this project, I neglected any deformation caused by temperature change.
 
-##Proposed Design
+## Proposed Design
 
 I decided to use a Warren truss configuration due to its simple geometry, rigidity, and relatively few members needed. The first step I took was creating an overall FBD representing the distributed load across one side of the bridge. Since the load is applied equally between the two truss sides, I needed to divide the 30KN applied pedestrian load by two. From there, I used the Tributary Length Method to apply vertical loads at the four lower joints experiencing the pedestrian load and solved for my reaction forces Ay and Gy.
 
@@ -40,7 +40,7 @@ In order to determine the load each member of the truss was experiencing, I used
 
 ![Method of joints calculations]({{ '/assets/images/MOJ.png' | relative_url }})
 
-##Truss Deflection Analysis
+## Truss Deflection Analysis
 
 However, this only gave me the internal axial forces acting inside the members, along with whether each member was in tension or compression. 
 
@@ -51,7 +51,7 @@ Therefore, I used the Unit-Load Method to analyze the vertical deflection of the
 I removed all real loads and applied a unit force of 1N in the direction of deflection at joint D since it lay on the axis of symmetry.
 This method allows me to calculate how the deformation of each member contributes to the collective displacement at joint D, and compare it to the allowable deflection of 25 mm.
 
-##Material and Cross Section
+## Material and Cross Section
 
 Before I was able to actually calculate the vertical deflection, normal stress, and the buckling resistance of the members, I needed to choose a material and cross-sectional geometry.
 
@@ -73,7 +73,7 @@ My Google spreadsheet allowed me to adjust the dimensions of the I-beam and obse
 
 The stress F.O.S. was never the limiting factor, so I focused on the buckling and how the dimensions impacted it since it was the primary design constraint. 
 
-##Self Weight
+## Self Weight
 
 Once I verified that my cross-section satisfied the stress, buckling, and deflection requirements, I moved on to including the self-weight of the members.
 
@@ -81,10 +81,9 @@ I used the density of steel, cross-sectionalarea, and length of each member to c
 
 Then, I updated my FBD and repeated the Method of Joints to account for self-weight and pedestrian loading.
 ![Self-weight calculations and updated force analysis]({{ '/assets/images/WeightedFBD.png' | relative_url }})
-
-##Final Design
-
 ![Final spreadsheet including self-weight]({{ '/assets/images/SelfWeightSheets%20Bridge.png' | relative_url }})
 
+## Final Design
+The design requirements were met.
+The final design consisted of two identical structural steel Warren trusses, 12 m long, 2 m tall, and separated by a bridge of 2 m. 
 ![Final bridge results]({{ '/assets/images/Bridge%20Results.png' | relative_url }})
-
